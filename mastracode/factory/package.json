@@ -1,7 +1,7 @@
 {
   "name": "@mastra/factory",
   "version": "0.10.0-alpha.12",
-  "description": "Mastra Software Factory module: the server core behind the Mastra Software Factory — storage domains, integrations, and surfaces for agent-powered software delivery",
+  "description": "Mastra Software Factory module: the server core behind the Mastra Software Factory \u2014 storage domains, integrations, and surfaces for agent-powered software delivery",
   "type": "module",
   "publishConfig": {
     "access": "public"
@@ -29,7 +29,7 @@
     "./package.json": "./package.json"
   },
   "scripts": {
-    "build:lib": "tsdown --silent --config tsdown.config.ts",
+    "build:lib": "node init && tsdown --silent --config tsdown.config.ts",
     "smoke:dist": "node --input-type=module -e \"import('./dist/index.js').then(() => console.log('dist import ok')).catch(e => { console.error(e.message); process.exit(1); })\"",
     "check": "tsc --noEmit",
     "test": "vitest run",

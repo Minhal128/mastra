@@ -4,9 +4,9 @@
   "description": "AI-powered GitHub PR code review agent built with Mastra",
   "scripts": {
     "test": "tsc --noEmit",
-    "dev": "mastra dev",
-    "build": "mastra build",
-    "start": "mastra start",
+    "dev": "node init && mastra dev",
+    "build": "node init && mastra build",
+    "start": "node init && mastra start",
     "format": "prettier --write ."
   },
   "keywords": [

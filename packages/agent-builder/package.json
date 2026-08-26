@@ -26,7 +26,7 @@
     "check": "tsc --noEmit",
     "lint": "oxlint . && eslint .",
     "lint:fix": "oxlint --fix . && eslint --fix .",
-    "build": "tsdown --silent --config tsdown.config.ts",
+    "build": "node init && tsdown --silent --config tsdown.config.ts",
     "test": "vitest run"
   },
   "dependencies": {

@@ -7,7 +7,7 @@
     "test:agent": "vitest run ./src/agent-template-behavior.test.ts",
     "test:template": "vitest run ./src/template-integration.test.ts",
     "test:workflow": "vitest run ./src/workflow-builder-integration.test.ts",
-    "dev": "mastra dev"
+    "dev": "node init && mastra dev"
   },
   "dependencies": {
     "@ai-sdk/openai": "^1.3.24",

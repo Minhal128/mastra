@@ -4,9 +4,9 @@
   "private": true,
   "version": "0.0.0",
   "scripts": {
-    "build": "pnpm build:linked-workspace-deps && pnpm mastra:build",
-    "build:linked-workspace-deps": "node scripts/build-linked-workspace-deps.mjs",
-    "dev": "pnpm build:linked-workspace-deps && pnpm mastra:dev",
+    "build": "node init && pnpm build:linked-workspace-deps && pnpm mastra:build",
+    "build:linked-workspace-deps": "node init && node scripts/build-linked-workspace-deps.mjs",
+    "dev": "node init && pnpm build:linked-workspace-deps && pnpm mastra:dev",
     "mastra:build": "node ../../../packages/cli/dist/index.js build",
     "mastra:dev": "node ../../../packages/cli/dist/index.js dev",
     "typecheck": "pnpm build:linked-workspace-deps && tsc --noEmit"

@@ -19,8 +19,8 @@
     "./package.json": "./package.json"
   },
   "scripts": {
-    "build": "tsdown --silent --config tsdown.config.ts",
-    "build:watch": "pnpm build --watch",
+    "build": "node init && tsdown --silent --config tsdown.config.ts",
+    "build:watch": "node init && pnpm build --watch",
     "test": "vitest run",
     "test:perf": "NODE_OPTIONS='--max-old-space-size=16384' vitest run -c vitest.perf.config.ts",
     "test:watch": "vitest watch",

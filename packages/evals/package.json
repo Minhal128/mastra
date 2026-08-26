@@ -63,9 +63,9 @@
   },
   "scripts": {
     "check": "tsc --noEmit",
-    "build:lib": "pnpm check && tsdown --silent --config tsdown.config.ts",
+    "build:lib": "node init && pnpm check && tsdown --silent --config tsdown.config.ts",
     "prepack": "tsx ../../scripts/generate-package-docs.ts",
-    "build:watch": "pnpm build:lib --watch",
+    "build:watch": "node init && pnpm build:lib --watch",
     "test": "vitest",
     "lint": "oxlint . && eslint .",
     "lint:fix": "oxlint --fix . && eslint --fix ."

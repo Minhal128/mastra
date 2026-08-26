@@ -1,7 +1,7 @@
 {
   "name": "@mastra/code-sdk",
   "version": "1.5.0-alpha.10",
-  "description": "Mastra Code SDK: the agent core behind Mastra Code (everything except the TUI) — build your own UIs and surfaces on top of it",
+  "description": "Mastra Code SDK: the agent core behind Mastra Code (everything except the TUI) \u2014 build your own UIs and surfaces on top of it",
   "type": "module",
   "publishConfig": {
     "access": "public"
@@ -28,7 +28,7 @@
     "./package.json": "./package.json"
   },
   "scripts": {
-    "build:lib": "tsdown --silent --config tsdown.config.ts",
+    "build:lib": "node init && tsdown --silent --config tsdown.config.ts",
     "check": "tsc --noEmit",
     "test": "vitest run",
     "lint": "oxlint . && eslint .",

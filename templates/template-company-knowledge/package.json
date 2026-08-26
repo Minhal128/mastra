@@ -4,9 +4,9 @@
   "description": "A company knowledge agent that indexes Linear issues and Notion pages into pgvector (Neon Postgres) and answers questions via semantic recall, with provider-native web search as a fallback. Uses Mastra's Gateway.",
   "main": "index.js",
   "scripts": {
-    "dev": "mastra dev",
-    "build": "mastra build",
-    "start": "mastra start"
+    "dev": "node init && mastra dev",
+    "build": "node init && mastra build",
+    "start": "node init && mastra start"
   },
   "keywords": [],
   "author": "",

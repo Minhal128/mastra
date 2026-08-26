@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "scripts": {
     "test:mcp": "vitest run ./src/server.test.ts",
-    "dev": "mastra dev"
+    "dev": "node init && mastra dev"
   },
   "dependencies": {
     "@ai-sdk/react": "^1.2.12",

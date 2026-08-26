@@ -62,8 +62,8 @@
   "scripts": {
     "lint": "oxlint . && eslint .",
     "lint:fix": "oxlint --fix . && eslint --fix .",
-    "build:lib": "tsdown --silent --config tsdown.config.ts",
-    "build:patch-commonjs": "node ../../scripts/commonjs-tsc-fixer.js",
+    "build:lib": "node init && tsdown --silent --config tsdown.config.ts",
+    "build:patch-commonjs": "node init && node ../../scripts/commonjs-tsc-fixer.js",
     "test": "vitest run"
   },
   "keywords": [

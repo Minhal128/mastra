@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "mastra dev",
-    "build": "mastra build"
+    "dev": "node init && mastra dev",
+    "build": "node init && mastra build"
   },
   "dependencies": {
     "@mastra/core": "latest",

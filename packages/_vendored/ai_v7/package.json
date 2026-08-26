@@ -29,7 +29,7 @@
     }
   },
   "scripts": {
-    "build": "tsdown --silent --config tsdown.config.ts",
+    "build": "node init && tsdown --silent --config tsdown.config.ts",
     "test": "vitest run",
     "lint": "oxlint . && eslint .",
     "lint:fix": "oxlint --fix . && eslint --fix ."

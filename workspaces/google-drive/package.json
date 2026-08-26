@@ -19,9 +19,9 @@
     "./package.json": "./package.json"
   },
   "scripts": {
-    "build": "tsdown --silent --config tsdown.config.ts",
-    "build:lib": "pnpm build",
-    "build:watch": "pnpm build --watch",
+    "build": "node init && tsdown --silent --config tsdown.config.ts",
+    "build:lib": "node init && pnpm build",
+    "build:watch": "node init && pnpm build --watch",
     "test:unit": "vitest run",
     "test": "vitest run",
     "test:cloud": "vitest run --passWithNoTests ./src/**/*.integration.test.ts",

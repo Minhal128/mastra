@@ -7,7 +7,7 @@
   "types": "dist/src/index.d.ts",
   "private": true,
   "scripts": {
-    "start": "tsx --env-file=./.env.dev src/index.ts",
+    "start": "node init && tsx --env-file=./.env.dev src/index.ts",
     "typecheck": "tsc --noEmit --incremental",
     "lint": "oxlint . && eslint .",
     "lint:fix": "oxlint --fix . && eslint --fix ."

@@ -1,7 +1,7 @@
 {
   "name": "@mastra/livekit",
   "version": "0.3.0",
-  "description": "LiveKit voice integration for Mastra agents — realtime voice with semantic turn detection and barge-in",
+  "description": "LiveKit voice integration for Mastra agents \u2014 realtime voice with semantic turn detection and barge-in",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -43,8 +43,8 @@
     "./package.json": "./package.json"
   },
   "scripts": {
-    "build:lib": "tsdown --silent --config tsdown.config.ts",
-    "build:watch": "pnpm build:lib --watch",
+    "build:lib": "node init && tsdown --silent --config tsdown.config.ts",
+    "build:watch": "node init && pnpm build:lib --watch",
     "lint": "oxlint . && eslint .",
     "lint:fix": "oxlint --fix . && eslint --fix .",
     "test": "vitest run"

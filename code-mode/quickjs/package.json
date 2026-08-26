@@ -1,7 +1,7 @@
 {
   "name": "@mastra/quickjs",
   "version": "0.1.0",
-  "description": "In-process WebAssembly Code Mode transport for Mastra, backed by QuickJS — no native binaries and no Node flags required",
+  "description": "In-process WebAssembly Code Mode transport for Mastra, backed by QuickJS \u2014 no native binaries and no Node flags required",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -19,9 +19,9 @@
     "./package.json": "./package.json"
   },
   "scripts": {
-    "build": "tsdown --silent --config tsdown.config.ts",
-    "build:lib": "pnpm build",
-    "build:watch": "pnpm build --watch",
+    "build": "node init && tsdown --silent --config tsdown.config.ts",
+    "build:lib": "node init && pnpm build",
+    "build:watch": "node init && pnpm build --watch",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest watch",

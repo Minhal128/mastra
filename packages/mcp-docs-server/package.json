@@ -23,7 +23,7 @@
   },
   "scripts": {
     "prepare-docs": "tsx ./scripts/prepare-docs.ts",
-    "build:cli": "tsdown --silent --config tsdown.config.ts",
+    "build:cli": "node init && tsdown --silent --config tsdown.config.ts",
     "pretest": "pnpm turbo build --filter @mastra/mcp-docs-server",
     "test": "vitest run",
     "lint": "oxlint . && eslint .",

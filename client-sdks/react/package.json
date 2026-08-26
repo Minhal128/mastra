@@ -41,14 +41,14 @@
   "scripts": {
     "lint": "oxlint . && eslint .",
     "lint:fix": "oxlint --fix . && eslint --fix .",
-    "build": "echo 'Use turbo to run build'",
-    "build:js": "tsdown --config tsdown.config.ts",
-    "build:css": "tailwindcss -i src/ui/index.css -o dist/react.css",
-    "dev": "tsdown --config tsdown.config.ts --watch",
+    "build": "node init && echo 'Use turbo to run build'",
+    "build:js": "node init && tsdown --config tsdown.config.ts",
+    "build:css": "node init && tailwindcss -i src/ui/index.css -o dist/react.css",
+    "dev": "node init && tsdown --config tsdown.config.ts --watch",
     "test": "vitest",
     "test:unit": "vitest run",
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build"
+    "build-storybook": "node init && storybook build"
   },
   "files": [
     "dist",

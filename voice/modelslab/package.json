@@ -23,8 +23,8 @@
     "./package.json": "./package.json"
   },
   "scripts": {
-    "build": "tsdown --silent --config tsdown.config.ts",
-    "build:watch": "tsdown build --watch && tsc -p tsconfig.build.json",
+    "build": "node init && tsdown --silent --config tsdown.config.ts",
+    "build:watch": "node init && tsdown build --watch && tsc -p tsconfig.build.json",
     "test": "vitest run",
     "lint": "oxlint . && eslint .",
     "lint:fix": "oxlint --fix . && eslint --fix ."

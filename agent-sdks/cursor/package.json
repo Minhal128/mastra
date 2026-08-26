@@ -23,10 +23,10 @@
     "./package.json": "./package.json"
   },
   "scripts": {
-    "build": "pnpm build:lib",
-    "build:lib": "tsdown --silent --config tsdown.config.ts",
+    "build": "node init && pnpm build:lib",
+    "build:lib": "node init && tsdown --silent --config tsdown.config.ts",
     "prepack": "tsx ../../scripts/generate-package-docs.ts",
-    "build:watch": "pnpm build:lib --watch",
+    "build:watch": "node init && pnpm build:lib --watch",
     "test": "vitest run --passWithNoTests",
     "lint": "oxlint . && eslint .",
     "lint:fix": "oxlint --fix . && eslint --fix ."

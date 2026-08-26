@@ -23,9 +23,9 @@
     "CHANGELOG.md"
   ],
   "scripts": {
-    "build:lib": "tsdown --silent --config tsdown.config.ts",
+    "build:lib": "node init && tsdown --silent --config tsdown.config.ts",
     "prepack": "tsx ../../scripts/generate-package-docs.ts",
-    "dev": "tsdown --watch && tsc -p tsconfig.build.json",
+    "dev": "node init && tsdown --watch && tsc -p tsconfig.build.json",
     "clean": "rm -rf dist",
     "lint": "oxlint . && eslint .",
     "lint:fix": "oxlint --fix . && eslint --fix .",

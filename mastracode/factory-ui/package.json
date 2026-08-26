@@ -5,9 +5,9 @@
   "type": "module",
   "description": "Browser application for MastraCode: React SPA, client data layer, Vite config, and UI tests. Produces the Factory SPA bundled by the Mastra CLI.",
   "scripts": {
-    "dev": "MASTRACODE_ENV_DIR=../web vite --config src/vite.config.ts",
-    "dev:api": "pnpm --dir ../web api",
-    "build": "vite --config src/vite.config.ts build",
+    "dev": "node init && MASTRACODE_ENV_DIR=../web vite --config src/vite.config.ts",
+    "dev:api": "node init && pnpm --dir ../web api",
+    "build": "node init && vite --config src/vite.config.ts build",
     "typecheck": "tsc --noEmit -p src/ui/tsconfig.json",
     "test": "vitest run",
     "test:unit": "vitest run --project unit:factory-ui",

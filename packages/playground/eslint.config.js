@@ -1,5 +1,12 @@
 import { createConfig } from '@internal/lint/eslint';
 import reactRefresh from 'eslint-plugin-react-refresh';
+import { createRequire } from 'module';
+import { createRequire } from 'module';
+
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
+
+const require = createRequire(import.meta.url);
 
 const reactHooks = (await import('eslint-plugin-react-hooks')).default;
 

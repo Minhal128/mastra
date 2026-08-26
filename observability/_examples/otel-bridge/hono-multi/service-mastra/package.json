@@ -5,8 +5,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "tsc",
-    "start": "tsx --import=./src/instrumentation.ts src/index.ts",
+    "build": "node init && tsc",
+    "start": "node init && tsx --import=./src/instrumentation.ts src/index.ts",
     "lint": "prettier --check '**/*.{js,ts}'",
     "lint:fix": "prettier --write '**/*.{js,ts}'"
   },

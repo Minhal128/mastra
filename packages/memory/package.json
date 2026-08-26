@@ -34,9 +34,9 @@
   },
   "scripts": {
     "check": "tsc --noEmit",
-    "build:lib": "tsdown --silent --config tsdown.config.ts",
+    "build:lib": "node init && tsdown --silent --config tsdown.config.ts",
     "prepack": "tsx ../../scripts/generate-package-docs.ts",
-    "build:watch": "pnpm build:lib --watch",
+    "build:watch": "node init && pnpm build:lib --watch",
     "test:integration": "cd integration-tests && pnpm run test",
     "test:unit": "pnpm vitest run ./src/*",
     "test": "pnpm test:integration && pnpm test:unit",

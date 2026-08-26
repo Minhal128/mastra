@@ -12,8 +12,8 @@
     "CHANGELOG.md"
   ],
   "scripts": {
-    "dev": "tsdown --watch",
-    "build": "tsdown --silent --config tsdown.config.ts",
+    "dev": "node init && tsdown --watch",
+    "build": "node init && tsdown --silent --config tsdown.config.ts",
     "test": "vitest run",
     "test:watch": "vitest watch",
     "typecheck": "tsc --noEmit --incremental",

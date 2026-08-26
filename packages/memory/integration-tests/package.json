@@ -5,7 +5,7 @@
   "scripts": {
     "test": "vitest run",
     "compile:worker": "npx tsc ./src/worker/generic-memory-worker.ts ./src/worker/mock-embedder.ts --ignoreConfig --types node --esModuleInterop --resolveJsonModule --module commonjs --target es2020 --outDir ./ --rootDir ./ --skipLibCheck",
-    "dev": "mastra dev"
+    "dev": "node init && mastra dev"
   },
   "dependencies": {
     "@ai-sdk/anthropic-v5": "npm:@ai-sdk/anthropic@^2.0.81",

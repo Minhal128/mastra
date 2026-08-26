@@ -5,11 +5,11 @@
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "dev:mastra": "mastra dev",
-    "dev:mcp": "tsx src/mcp-server/server.ts",
-    "dev": "concurrently \"pnpm run dev:mastra\" \"pnpm run dev:mcp\"",
-    "build": "mastra build",
-    "start": "mastra start"
+    "dev:mastra": "node init && mastra dev",
+    "dev:mcp": "node init && tsx src/mcp-server/server.ts",
+    "dev": "node init && concurrently \"pnpm run dev:mastra\" \"pnpm run dev:mcp\"",
+    "build": "node init && mastra build",
+    "start": "node init && mastra start"
   },
   "keywords": [
     "agent",

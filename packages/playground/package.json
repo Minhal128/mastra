@@ -27,10 +27,10 @@
     "url": "https://github.com/mastra-ai/mastra/issues"
   },
   "scripts": {
-    "dev": "MASTRA_AUTO_DETECT_URL=true vite",
-    "build": "vite build",
-    "build:lib": "vite build",
-    "build:watch": "vite build --watch",
+    "dev": "node init && MASTRA_AUTO_DETECT_URL=true vite",
+    "build": "node init && vite build",
+    "build:lib": "node init && vite build",
+    "build:watch": "node init && vite build --watch",
     "lint": "oxlint . && eslint --no-warn-ignored .",
     "lint:fix": "oxlint --fix . && eslint --fix --no-warn-ignored .",
     "typecheck": "tsc --noEmit -p tsconfig.build.json",

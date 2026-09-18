@@ -21,8 +21,8 @@
     "./package.json": "./package.json"
   },
   "scripts": {
-    "build": "tsdown --silent --config tsdown.config.ts",
-    "build:cli": "tsdown src/stdio.ts --format esm --no-dts --treeshake=smallest --splitting && tsc -p tsconfig.build.json",
+    "build": "node init && tsdown --silent --config tsdown.config.ts",
+    "build:cli": "node init && tsdown src/stdio.ts --format esm --no-dts --treeshake=smallest --splitting && tsc -p tsconfig.build.json",
     "pretest": "pnpm turbo build --filter @mastra/mcp-registry-registry",
     "test": "vitest run",
     "lint": "oxlint . && eslint .",

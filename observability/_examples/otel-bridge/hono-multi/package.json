@@ -5,7 +5,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "pnpm --filter @mastra/hono-multi-instrumentation build && pnpm --filter @mastra/hono-multi-service-mastra build",
+    "build": "node init && pnpm --filter @mastra/hono-multi-instrumentation build && pnpm --filter @mastra/hono-multi-service-mastra build",
     "test": "vitest run",
     "docker:up": "docker-compose up -d",
     "docker:down": "docker-compose down"

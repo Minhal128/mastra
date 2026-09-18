@@ -23,8 +23,8 @@
     }
   },
   "scripts": {
-    "build:lib": "tsdown --silent --config tsdown.config.ts",
-    "build": "api-extractor run --local",
+    "build:lib": "node init && tsdown --silent --config tsdown.config.ts",
+    "build": "node init && api-extractor run --local",
     "test": "vitest run",
     "lint": "oxlint . && eslint .",
     "lint:fix": "oxlint --fix . && eslint --fix ."

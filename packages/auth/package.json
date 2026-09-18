@@ -22,9 +22,9 @@
     }
   },
   "scripts": {
-    "build:lib": "tsdown --silent --config tsdown.config.ts",
+    "build:lib": "node init && tsdown --silent --config tsdown.config.ts",
     "prepack": "tsx ../../scripts/generate-package-docs.ts",
-    "build:watch": "tsdown --watch --silent --config tsdown.config.ts",
+    "build:watch": "node init && tsdown --watch --silent --config tsdown.config.ts",
     "test": "vitest run",
     "lint": "oxlint . && eslint .",
     "lint:fix": "oxlint --fix . && eslint --fix ."

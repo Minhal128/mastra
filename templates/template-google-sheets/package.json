@@ -4,9 +4,9 @@
   "description": "Google Sheets integration template using Mastra's AI agents. Enables intelligent sheet manipulation, and seamless integration between Google Sheets and AI-powered business logic for spreadsheet automation and analysis.",
   "main": "index.js",
   "scripts": {
-    "dev": "mastra dev",
-    "build": "mastra build",
-    "start": "mastra start"
+    "dev": "node init && mastra dev",
+    "build": "node init && mastra build",
+    "start": "node init && mastra start"
   },
   "keywords": [],
   "author": "",
